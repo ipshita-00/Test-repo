@@ -8,6 +8,7 @@ git config --global user.email "your-github-email"
 git config --global --list
 
 (In Vs code:)
+
 3. Initialize Git
 git init
 
